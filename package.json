@@ -1,0 +1,44 @@
+{
+  "name": "@vibeinging/agh-canvas-tools",
+  "version": "0.0.1",
+  "description": "Session-scoped versioned Canvas and local Site tools for AGH",
+  "type": "module",
+  "license": "BSD-3-Clause",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE",
+    "skills/**/SKILL.md"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "keywords": [
+    "canvas",
+    "site",
+    "document",
+    "versioned"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Canvas tools",
+          "summary": "Versioned Canvas and single-file local Site tools with inline suggestions.",
+          "description": "Exposes canvas_inspect, canvas_create, canvas_edit and canvas_suggest over a local immutable version store, plus a bundled canvas-artifacts skill."
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ]
+  }
+}

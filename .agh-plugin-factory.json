@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "@vibeinging/agh-canvas-tools",
+  "version": "0.0.1",
+  "canonicalId": "npm:@vibeinging/dsh-canvas-tools@0.0.1",
+  "originRepo": "vibeinging/dsh-desktop",
+  "sourceDigest": "sha256:4736e3395bb1b905bc306689d371942325af51aadf4c1aa504d3728b6e69065f",
+  "candidateDigest": "sha256:5860506f5e057b9dde50b67286a6de157f7465af5591c3f4eeb128878cac558d",
+  "updatedAt": "2026-12-20T10:11:02.956Z"
+}
